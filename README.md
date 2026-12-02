@@ -1,2 +1,17 @@
 # THE-INVESTMENT-LAB
-6 never-before-seen interactive simulations built from a complete course in Investment Analysis &amp; Portfolio Management. Learn by doing — not reading.
+6 never-before-seen interactive simulations built from a complete course in Investment Analysis & Portfolio Management. Learn by doing, not reading.
+
+Live version: https://rahulsharmars1988-netizen.github.io/THE-INVESTMENT-LAB/
+
+## Use it, fix it, build with me
+
+This resource is free and openly licensed under CC BY 4.0. You may use, adapt, translate and share it, including in your own teaching, as long as you credit the author.
+
+- **Use it:** open the live version above and use it in your classes or self-study.
+- **Report an error:** found a wrong figure, formula or explanation? Open an issue in this repository or email rahulsharma.rs1988@gmail.com.
+- **Adapt or translate it:** fork the repository and change it for your course, market or language. I would be glad to hear how you use it.
+- **Build with me:** if you teach a specialist subject and want to co-create a new simulation or module, get in touch.
+
+**Author:** Rahul Sharma, Dehradun, India
+
+**How this was made:** the code was written with generative AI tools. The subject content, structure, scenarios and expected answers were designed by the author.
